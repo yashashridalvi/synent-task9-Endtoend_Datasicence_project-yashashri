@@ -45,6 +45,11 @@ Use *Logistic Regression model*
 
 ## Output
 An interactive customer churn prediction dashboard.
-<img width="433" height="345" alt="image" src="https://github.com/user-attachments/assets/5a9bf576-29b5-4590-88f7-efc19edc561a" />
+
+<img width="299" height="383" alt="image" src="https://github.com/user-attachments/assets/8ce0a9f8-d819-4cc2-b891-fe6d92946175" /> 
+----
+<img width="338" height="371" alt="image" src="https://github.com/user-attachments/assets/472f7a27-1416-45bc-84e2-3479a7d5da64" />
+
+
 
 
